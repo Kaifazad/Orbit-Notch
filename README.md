@@ -4,7 +4,7 @@
   <p><b>The Floating Utility Notch & Universal Quick-Access HUD for Windows</b></p>
 
   <p>
-    <a href="https://github.com/Kaifazad/Orbit-Notch/releases/latest"><img src="https://img.shields.io/badge/GitHub-Latest_v0.2.4-10B981?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Latest v0.2.4" /></a>
+    <a href="https://github.com/Kaifazad/Orbit-Notch/releases/latest"><img src="https://img.shields.io/badge/GitHub-Latest_v0.2.4-10B981?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Latest v0.2.6" /></a>
     <a href="https://apps.microsoft.com/detail/9NT7MW2M4R45"><img src="https://img.shields.io/badge/Microsoft%20Store-Orbit%20Notch-0078D4?style=for-the-badge&logo=microsoftstore&logoColor=white" alt="Microsoft Store" /></a>
     <a href="PRIVACY.md"><img src="https://img.shields.io/badge/Privacy-100%25%20Offline-blueviolet?style=for-the-badge&logo=shield" alt="Privacy" /></a>
     <img src="https://img.shields.io/badge/License-Proprietary-F59E0B?style=for-the-badge" alt="License" />
